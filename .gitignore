@@ -1,6 +1,8 @@
 # Excel temporary and lock files
 ~$*.xlsx
 *.tmp
+*.inspect.ndjson
+node_modules/
 
 # Operating system files
 .DS_Store

@@ -1,10 +1,10 @@
 # Data Dictionary & Field Notes
 
-This is a working guide. Confirm every field against the actual source file before analysis; do not assume a column exists just because it is listed here.
+Confirmed against the 21-column Tableau Sample Superstore source file. The exact fields are listed below; `Row ID` is the unique line identifier and `Order ID` repeats when an order contains multiple product lines.
 
 | Expected field | Meaning | Validation |
 |---|---|---|
-| Row / Order ID | Order or line identifier | Repeated Order IDs may be valid |
+| Row ID / Order ID | Unique line identifier / order identifier | Row ID is unique; repeated Order IDs are valid |
 | Order Date | Date the order was placed | Parse as a date; document date range |
 | Ship Date | Date the order shipped | Check valid dates and chronology |
 | Ship Mode | Shipping method | Standardise labels only when justified |
