@@ -1,5 +1,3 @@
 # Executive Report
 
-Save the final PDF here as `executive_summary.pdf`.
-
-Suggested contents: business question, dataset and period, methodology, five evidence-based findings, three recommendations, limitations, and a dashboard image. Include only results that have been calculated and validated.
+The completed PDF is `executive_summary.pdf`. It contains five calculated findings, three practical recommendations, the data period and method, limitations, and the dashboard. Rebuild it with `python report/build_report.py` after regenerating `data/analysis_summary.json` and `screenshots/dashboard.png`.
